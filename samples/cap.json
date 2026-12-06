@@ -1,0 +1,78 @@
+{
+  "lease": {
+    "tenant_rsf": 10000,
+    "building_rsf": 200000,
+    "stated_share_pct": "5.00",
+    "share_decimals": 2,
+    "mode": "base_year",
+    "gross_up_target": "0.95",
+    "variable_categories": [
+      "janitorial",
+      "utilities"
+    ],
+    "controllable_categories": [
+      "janitorial",
+      "management"
+    ],
+    "cap": {
+      "formula": "base_simple",
+      "rate": "0.05"
+    }
+  },
+  "years": [
+    {
+      "year": 2024,
+      "expenses": {
+        "janitorial": "300000.00",
+        "utilities": "400000.00",
+        "management": "100000.00",
+        "taxes": "500000.00",
+        "insurance": "100000.00"
+      },
+      "occupied_rsf": 150000,
+      "term_days": 365,
+      "year_days": 365
+    },
+    {
+      "year": 2025,
+      "expenses": {
+        "janitorial": "400000.00",
+        "utilities": "440000.00",
+        "management": "104000.00",
+        "taxes": "600000.00",
+        "insurance": "120000.00"
+      },
+      "occupied_rsf": 180000,
+      "term_days": 365,
+      "year_days": 365
+    }
+  ],
+  "statement": [
+    {
+      "year": 2024,
+      "occupancy_denominator_rsf": 200000,
+      "grossed": {
+        "janitorial": "380000.00",
+        "utilities": "506666.67",
+        "management": "100000.00",
+        "taxes": "500000.00",
+        "insurance": "100000.00"
+      },
+      "controllable_after_cap": "480000.00",
+      "tenant_charge": "0.00"
+    },
+    {
+      "year": 2025,
+      "occupancy_denominator_rsf": 200000,
+      "grossed": {
+        "janitorial": "422222.22",
+        "utilities": "464444.44",
+        "management": "104000.00",
+        "taxes": "600000.00",
+        "insurance": "120000.00"
+      },
+      "controllable_after_cap": "504000.00",
+      "tenant_charge": "5088.89"
+    }
+  ]
+}
